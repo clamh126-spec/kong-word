@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-前往本仓库的 [Releases](../../releases/latest) 页面，下载 `app-release.apk` 并安装即可。
+点击直接下载原版安装包：[app-release.apk](https://github.com/clamh126-spec/kong-word/raw/main/dist/app-release.apk)（通用架构全功能原件，约 49 MB）。
 
 ## 主要功能
 
